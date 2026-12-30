@@ -1,0 +1,13 @@
+MATLAB/results/
+MATLAB/ablation_results/
+Python/results/
+.venv/
+__pycache__/
+*.py[cod]
+*.asv
+*.log
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
