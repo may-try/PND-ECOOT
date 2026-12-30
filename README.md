@@ -8,6 +8,12 @@ Research code for dual-network gating in enhanced coot optimization and multi-UA
 | 50-dimensional ablation, 12 variants | [MATLAB/main_ablation_D50.m](MATLAB/main_ablation_D50.m) | MATLAB/ablation_results/ |
 | Multi-UAV inspection | [Single run](Python/main.py) · [Two-map comparison](Python/run_batch.py) · [Parameter study](Python/run_parameter_sensitivity_task_final.py) | Python/results/ |
 
+## Experimental data
+
+[Data guide](Experimental_Data/README.md) · [Inspection results](Experimental_Data/UAV_Inspection/Overall_Summary.csv) · [50D ablation](Experimental_Data/Ablation/D50/average_ranks.csv)
+
+The archive contains 26,100 CEC2017 outcomes, 10,440 ablation runs and 300 inspection runs. Each inspection batch includes the per-run metrics, task assignments and trajectories. The inspection summary reports distance across all runs and gives separate counts for terrain feasibility and 4 m separation.
+
 ## CEC2017 comparison and ablation
 
 Open the MATLAB folder in a fresh MATLAB session. The Windows x64 MEX binary and its C++ source share the input_data directory. The experiments use Statistics and Machine Learning Toolbox. Set requested_workers to 1 for serial ablation. Multiple workers require Parallel Computing Toolbox.
@@ -73,4 +79,4 @@ python run_parameter_sensitivity_task_final.py status "PLAN_DIR"
 
 - The comparison uses the 26_9_28 candidate driver and PairNet implementation. The original driver changed directories into 26_7_24. The packaged driver resolves dependencies locally, isolates algorithm helpers and defaults to 30 dimensions. The 26_7_24 ablation driver was named D30 despite its 50-dimensional settings.
 - Map inputs were paired using the selected 300 run records. The parameter plan preserves the original 240 settings and seeds. The Python source is the supplied working version and has changed since the archived runs.
-- This repository contains code and required inputs. Historical result folders, local environments and manuscript files are excluded.
+- The [experimental data](Experimental_Data/README.md) cover the CEC2017 comparison, the 50D ablation and both inspection maps. The parameter study has code only.
